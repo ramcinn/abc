@@ -1,4 +1,4 @@
-# Oracle SQL — ściąga
+# Oracle SQL
 
 ## 1. Model wykonania, CTE, specyfika Oracle
 
